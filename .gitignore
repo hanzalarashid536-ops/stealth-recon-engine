@@ -1,0 +1,11 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+env/
+
+# Operational Security: Never upload scan results
+*.json
+report*.json
